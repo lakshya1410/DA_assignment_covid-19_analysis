@@ -1,7 +1,7 @@
 # Covid-19 Analysis and Prediction - DA_Assignment
 # Submitted to = Vishnu sir
-# Submitted By = Lakshya Tripathi
-# Roll no = 2301921520103
+# Submitted By = Lakshya Tripathi , Harsh Kumar , Luv Agnihotri , Devansh Agrawal
+# Roll no = 2301921520103, 76 , 104, 65
 *************************************************************************************
 
 It's a Machine learning project where I have analyzed the current situation of Covid-19 of India with respect to the world and predicted the cases and outcomes of the analysis.
